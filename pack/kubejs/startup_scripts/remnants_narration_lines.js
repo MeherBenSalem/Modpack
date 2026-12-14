@@ -794,7 +794,7 @@ global.REMNANTS_NARRATION = {
   },
   "s1_prologue/know_enemy": {
     "line": "s1_prologue_know_enemy",
-    "chat": true
+    "chat": false
   },
   "s1_prologue/village": {
     "line": "s1_prologue_village",

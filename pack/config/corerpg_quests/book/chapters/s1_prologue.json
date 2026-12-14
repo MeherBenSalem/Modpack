@@ -624,9 +624,8 @@
       "tasks": [
         {
           "id": "s1_prologue/know_enemy/task0",
-          "type": "advancement",
-          "advancement": "remnant_mobs:know_thy_enemy",
-          "title": "lang:advancements.remnant_mobs.know_thy_enemy.title"
+          "type": "checkmark",
+          "title": "I can read a monster's crest"
         }
       ],
       "rewards": [

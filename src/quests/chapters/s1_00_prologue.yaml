@@ -240,7 +240,7 @@ quests:
       &7Common&r → &aVeteran&r → &9Elite&r → &5Champion&r → &cRemnant&r
 
       &7Ranked monsters carry &etraits&7 (Vampiric, Blinking, Packleader…) under their name. Every ranked kill drops a &6Remnant Shard&7; crush it to absorb its &6Valor&7. A &6Hunter's Lens&7 reads a monster's threat before you commit. Take this one.
-    tasks: [{advancement: "remnant_mobs:know_thy_enemy"}]
+    tasks: [{checkmark: "I can read a monster's crest"}]
     rewards: [{item: remnant_mobs:hunters_lens}, {xp: 60}]
 
   - key: valor

@@ -126,7 +126,7 @@ hash = "8d49deb76b33d0640df12c9e1c5dee3ddc13af8ef848f063fcfcadec813d7f6e"
 
 [[files]]
 file = "config/corerpg_quests/book/chapters/s1_prologue.json"
-hash = "c30a39a59274ebf6a627cccd7b0fc4a0cafbdf3d3c56f96b99a0d5879c1b4aaa"
+hash = "80141144ac14632386f6622bf500cfa7e01b006529cf75cc3ce197ed8b0ddbb8"
 
 [[files]]
 file = "config/corerpg_quests/book/chapters/w_bestiary.json"
@@ -413,8 +413,12 @@ file = "config/ras/blocks_lock.json"
 hash = "0fcfcd72de35655aed79560309f140e603c8172df157c20fd89204b7adde48be"
 
 [[files]]
+file = "config/ras/display/overlay.json"
+hash = "e24e9233a30959031fca90cead5f6d747a62956d514a9e68b9f0b2f4a8557944"
+
+[[files]]
 file = "config/ras/items_lock.json"
-hash = "ec5e31f83aba1275b93cce1555ea510477b2a1dafb2d47545374ff165ffecc8b"
+hash = "22e0109b50b31830bc725484ffc74868001b31b3d129c8c56d35c37996d7a702"
 
 [[files]]
 file = "config/ras/levelup_rewards.json"
@@ -454,7 +458,7 @@ hash = "40452297da20c70bc9c76284874a3a59a22623c827bfe04b692292e44beecb3d"
 
 [[files]]
 file = "config/runeborn-client.json"
-hash = "69aa0c8771f776719d38331e3659d91421f37dad072797b231ac220834ecb513"
+hash = "b5b0125795a5476dce8164d26b408f11a9457e8e650c3af7c6006200aecc059b"
 
 [[files]]
 file = "config/runeborn-server.json"
@@ -463,6 +467,10 @@ hash = "061490e1066e997fb9fd475f32f6b04284aea68f79d6c8a43927636a1549524c"
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "e278f3834c56995f246ce8bcfd2f340d846b94056e919d02e602e3e743fa64aa"
+
+[[files]]
+file = "config/tbos-client.json"
+hash = "a79441e960a18b2373c3aa2d105317b579859bb4a5b7a4dff360190d12586d9f"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/environment/sun.png"
@@ -1462,7 +1470,7 @@ hash = "63d8b0597649f971f9843d11c37c62dfddabb3f85ee843b2b08e6cef57b2d8bb"
 
 [[files]]
 file = "kubejs/startup_scripts/remnants_narration_lines.js"
-hash = "3c5010e0c58e8788b708ad0460a1d9a8207f24e87c4de3543742addc4384a127"
+hash = "65ff33b3425117035eb84e3cce8b118e3b05d8240d2eed4506022d152aaa07dc"
 
 [[files]]
 file = "kubejs/startup_scripts/remnants_threshold_layout.js"

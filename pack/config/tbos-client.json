@@ -1,0 +1,18 @@
+{
+  "// effectQuality": "Reconstruction effect quality: 0 minimal, 1 low, 2 medium, 3 high.",
+  "effectQuality": 2,
+  "// reducedMotion": "Use a restrained crossfade-style particle motion.",
+  "reducedMotion": false,
+  "// overlayIntensity": "Reserved intensity control for the Lens HUD overlay.",
+  "overlayIntensity": 0.65,
+  "abilityHud": {
+    "// visible": "Show the Memory ability strip and its pending-choice hint.",
+    "visible": true,
+    "// anchor": "Where the ability strip is placed from: BOTTOM_CENTER (above the hotbar), BOTTOM_LEFT, BOTTOM_RIGHT, TOP_LEFT, TOP_CENTER or TOP_RIGHT.",
+    "anchor": "BOTTOM_RIGHT",
+    "// offsetX": "GUI pixels to move the ability strip right from its anchor (negative moves it left).",
+    "offsetX": 0,
+    "// offsetY": "GUI pixels to move the ability strip down from its anchor (negative moves it up).",
+    "offsetY": -48
+  }
+}

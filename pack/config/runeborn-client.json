@@ -6,7 +6,7 @@
   "showTargetBar": false,
   "showBossBars": true,
   "showEquipment": true,
-  "hudOffsetX": 0,
+  "hudOffsetX": 116,
   "hudOffsetY": 0,
   "hudScale": 1.0
 }

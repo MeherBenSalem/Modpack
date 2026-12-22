@@ -85,6 +85,13 @@ jobs:
         id: client
         continue-on-error: true
         run: python3 tools/test_client.py --curseforge --seconds 120 --xmx 8G 2>&1 | tee reports/test-client.txt; exit ${PIPESTATUS[0]}
+      - name: Put a small copy of the game screenshot in the log (for reading without the artifact)
+        if: always()
+        run: |
+          for f in run/client/boot.png run/client/boot-end.png; do
+            [ -f "$f" ] || continue
+            echo "IMG $f"; convert "$f" -resize 1280x -quality 70 jpg:- | base64 -w 0; echo; echo "END"
+          done
       - name: Collect reports
         if: always()
         run: |
@@ -142,6 +149,13 @@ jobs:
         id: client
         continue-on-error: true
         run: python3 tools/test_client.py --curseforge --seconds 90 --xmx 8G 2>&1 | tee reports/test-client.txt; exit ${PIPESTATUS[0]}
+      - name: Put a small copy of the game screenshot in the log (for reading without the artifact)
+        if: always()
+        run: |
+          for f in run/client/boot.png run/client/boot-end.png; do
+            [ -f "$f" ] || continue
+            echo "IMG $f"; convert "$f" -resize 1280x -quality 70 jpg:- | base64 -w 0; echo; echo "END"
+          done
       - name: Collect reports
         if: always()
         run: |

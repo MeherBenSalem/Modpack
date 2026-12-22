@@ -3,14 +3,11 @@ filename = "spore_and_stem-neoforge-1.21.1-2.0.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/56wxSt5P/versions/TWyouCfp/spore_and_stem-neoforge-1.21.1-2.0.1.jar"
-hash-format = "sha512"
-hash = "0f220313f92ade2cf49db18809fef38ce1dffdddfb83354d8a3d96cb958e29733f8f6adebce34df94e403c56a07b4ece1e525ce536d53d34057932fc2bf85245"
+hash-format = "sha1"
+hash = "cc231740fafc7add5d01e4501819916346563d7b"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
 file-id = 9474560
 project-id = 1390363
-[update.modrinth]
-mod-id = "56wxSt5P"
-version = "TWyouCfp"

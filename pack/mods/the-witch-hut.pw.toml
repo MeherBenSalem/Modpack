@@ -1,16 +1,13 @@
 name = "The Witch Hut (mod id better_witch_huts)"
-filename = "better_witch_huts-neoforge-1.21.1-2.0.1.jar"
+filename = "better_witch_huts-neoforge-1.21.1-2.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/xcgCWpcP/versions/qvWchC7T/better_witch_huts-neoforge-1.21.1-2.0.1.jar"
-hash-format = "sha512"
-hash = "0db1c32d00c58b68c08ac7fe18a8a1116f46630633a86957e3e749464d71311049dc3c68b614c4fe8ea50192ba9682b37d00d8a5cd14e5ac49684bc8b3a39637"
+hash-format = "sha1"
+hash = "605f564dc03335fc5edcd628c9d6fa481225c910"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9664070
+file-id = 9774982
 project-id = 1393188
-[update.modrinth]
-mod-id = "xcgCWpcP"
-version = "qvWchC7T"

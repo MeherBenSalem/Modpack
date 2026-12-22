@@ -3,14 +3,11 @@ filename = "chronofall-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kVfzGwSI/versions/PKf0f5lf/chronofall-neoforge-1.21.1-2.1.0.jar"
-hash-format = "sha512"
-hash = "b9c1adbb0f09a2b96be9e288474344a0467b6ed9c22238fab048bb8b4569d40bc73e8e9235298a92597773276d9919fe73fc3d3d65c9b9ccde8bf099ce4e42dd"
+hash-format = "sha1"
+hash = "f92c91175d7cee38e63cfe42b7ca4cb2ce062aff"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
 file-id = 9422677
 project-id = 1353400
-[update.modrinth]
-mod-id = "kVfzGwSI"
-version = "PKf0f5lf"

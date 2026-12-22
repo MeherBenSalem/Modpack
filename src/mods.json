@@ -2567,10 +2567,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1386319,
-   "file_id": 9382178,
-   "filename": "sprout_and_soil-neoforge-1.21.1-1.0.0.jar",
-   "release_type": "release",
-   "cf_slug": "sprout-and-soil"
+   "file_id": 9788307,
+   "filename": "sprout_and_soil-neoforge-1.21.1-1.0.2.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2661,8 +2659,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1499714,
-   "file_id": 9422136,
-   "filename": "muchmoredungeons-neoforge-1.21.1-2.0.1.jar"
+   "file_id": 10006777,
+   "filename": "muchmoredungeons-neoforge-1.21.1-2.0.2.jar"
   },
   "required_deps": [],
   "optional_deps": [],
@@ -2695,8 +2693,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1225026,
-   "file_id": 9664534,
-   "filename": "remnant_bosses-neoforge-1.21.1-3.1.2.jar"
+   "file_id": 10211998,
+   "filename": "remnant_bosses-neoforge-1.21.1-3.1.6.jar"
   },
   "required_deps": [
    "geckolib",
@@ -2715,8 +2713,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1305455,
-   "file_id": 9664137,
-   "filename": "better_with_gold-neoforge-1.21.1-2.0.2.jar"
+   "file_id": 10351407,
+   "filename": "better_with_gold-neoforge-1.21.1-2.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2734,8 +2732,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1564458,
-   "file_id": 9570837,
-   "filename": "remnantminimaps-neoforge-1.21.1-2.1.0.jar"
+   "file_id": 10351416,
+   "filename": "remnantminimaps-neoforge-1.21.1-2.3.0.jar"
   },
   "required_deps": [],
   "optional_deps": [],
@@ -2751,8 +2749,8 @@
   "license": "LicenseRef-All-Rights-Reserved",
   "curseforge": {
    "project_id": 1621994,
-   "file_id": 9686358,
-   "filename": "tbos-neoforge-1.21.1-1.0.2.jar"
+   "file_id": 10351472,
+   "filename": "tbos-neoforge-1.21.1-1.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2771,8 +2769,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1088344,
-   "file_id": 9685460,
-   "filename": "remnant_mobs-neoforge-1.21.1-3.2.1.jar"
+   "file_id": 10532600,
+   "filename": "remnant_mobs-neoforge-1.21.1-3.4.0.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2790,8 +2788,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1079687,
-   "file_id": 9539426,
-   "filename": "rpg_attribute_system-neoforge-1.21.1-5.1.3.jar"
+   "file_id": 10350814,
+   "filename": "rpg_attribute_system-neoforge-1.21.1-5.2.0.jar"
   },
   "required_deps": [
    "jauml"
@@ -2809,8 +2807,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1228643,
-   "file_id": 9418493,
-   "filename": "remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar"
+   "file_id": 10531259,
+   "filename": "remnants-skills-and-powers-neoforge-1.21.1-2.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2828,8 +2826,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1150827,
-   "file_id": 9713153,
-   "filename": "runeborn-neoforge-1.21.1-3.0.2.jar"
+   "file_id": 10351397,
+   "filename": "runeborn-neoforge-1.21.1-3.3.0.jar"
   },
   "required_deps": [],
   "optional_deps": [
@@ -2847,8 +2845,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1528758,
-   "file_id": 9539320,
-   "filename": "omnivault-1.21.1-neoforge-2.0.4.jar"
+   "file_id": 10321700,
+   "filename": "omnivault-neoforge-1.21.1-2.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [],
@@ -2885,8 +2883,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1409805,
-   "file_id": 9452375,
-   "filename": "christmas_ginger_house-neoforge-1.21.1-2.0.0.jar"
+   "file_id": 9788316,
+   "filename": "christmas_ginger_house-neoforge-1.21.1-2.0.3.jar"
   },
   "required_deps": [
    "jauml"
@@ -2904,8 +2902,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1393188,
-   "file_id": 9664070,
-   "filename": "better_witch_huts-neoforge-1.21.1-2.0.1.jar"
+   "file_id": 9774982,
+   "filename": "better_witch_huts-neoforge-1.21.1-2.0.2.jar"
   },
   "required_deps": [
    "jauml"
@@ -3766,8 +3764,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1585209,
-   "file_id": 9554692,
-   "filename": "corerpg-quests-1.21.1-neoforge-1.0.1.jar"
+   "file_id": 10211796,
+   "filename": "corerpg_quests-neoforge-1.21.1-1.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [],
@@ -4462,8 +4460,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1379111,
-   "file_id": 9474533,
-   "filename": "core_utilities-neoforge-1.21.1-2.0.3.jar"
+   "file_id": 9774044,
+   "filename": "core_utilities-neoforge-1.21.1-2.0.4.jar"
   },
   "required_deps": [],
   "optional_deps": [],

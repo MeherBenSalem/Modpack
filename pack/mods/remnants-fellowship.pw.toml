@@ -1,16 +1,13 @@
 name = "Remnants | Fellowship (mod id better_with_gold, formerly Better With Gold)"
-filename = "better_with_gold-neoforge-1.21.1-2.0.2.jar"
+filename = "better_with_gold-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/B3cmf35A/versions/ZpyhVvk3/better_with_gold-neoforge-1.21.1-2.0.2.jar"
-hash-format = "sha512"
-hash = "622e403fc25f62fc5cc271507a3361ec7f8d047bfd01815be795a6bf87fc0784fdb2d1b9f5413023dceca30a11b871b0fd7ed61cb6dd30fd8c051ad8c997d4b8"
+hash-format = "sha1"
+hash = "19edb021d730a23d6ab5e58c977f3583ace79057"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9664137
+file-id = 10351407
 project-id = 1305455
-[update.modrinth]
-mod-id = "B3cmf35A"
-version = "ZpyhVvk3"

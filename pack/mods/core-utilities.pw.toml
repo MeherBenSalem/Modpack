@@ -1,16 +1,13 @@
 name = "Core Utilities"
-filename = "core_utilities-neoforge-1.21.1-2.0.3.jar"
+filename = "core_utilities-neoforge-1.21.1-2.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uy92hxqE/versions/k7JqOtXh/core_utilities-neoforge-1.21.1-2.0.3.jar"
-hash-format = "sha512"
-hash = "a3f8813d2a8590e11b43ec5c6f12fe86327c50e8a074e01aaedd280461fdc171345fcea18b6b1069fda74eb1c1f879c06031e36aabd3d169e7d41b0bacf4c3a0"
+hash-format = "sha1"
+hash = "2474b778d85e93f20a075d16e1fe8265580fdfca"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9474533
+file-id = 9774044
 project-id = 1379111
-[update.modrinth]
-mod-id = "uy92hxqE"
-version = "k7JqOtXh"

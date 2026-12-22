@@ -1,16 +1,13 @@
 name = "OmniVault (formerly Simple Terminals)"
-filename = "omnivault-1.21.1-neoforge-2.0.4.jar"
+filename = "omnivault-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ss3e4qjk/versions/EBLpLHRv/omnivault-1.21.1-neoforge-2.0.4.jar"
-hash-format = "sha512"
-hash = "94ea03874abe34f7d4de8de22033963d0925494502f658b621f28a64dec1db146bbcd7e57fa4c4fe36a35c14c3544539368ababd1553afc8cd5c566b55910ad4"
+hash-format = "sha1"
+hash = "b7341925869054d568087edf8276163b72acf3d9"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9539320
+file-id = 10321700
 project-id = 1528758
-[update.modrinth]
-mod-id = "Ss3e4qjk"
-version = "EBLpLHRv"

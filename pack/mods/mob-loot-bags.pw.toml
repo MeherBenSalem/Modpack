@@ -3,14 +3,11 @@ filename = "mob_loot_bags-neoforge-1.21.1-2.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uEntVAnd/versions/huPqlxjq/mob_loot_bags-neoforge-1.21.1-2.0.3.jar"
-hash-format = "sha512"
-hash = "c05b0fa2d6fa252316bab559261e98568890ebd7782060ffacec5765ac331fbb6b29960bfa92ba0fc4318a0321fbf4cb4eaa784a68c9ce81c8ec89dcb7c05255"
+hash-format = "sha1"
+hash = "9178a38548143d4e331f861085bfc11b25b88e77"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
 file-id = 9680878
 project-id = 1093276
-[update.modrinth]
-mod-id = "uEntVAnd"
-version = "huPqlxjq"

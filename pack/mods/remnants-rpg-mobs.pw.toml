@@ -1,16 +1,13 @@
 name = "Remnants | RPG Mobs"
-filename = "remnant_mobs-neoforge-1.21.1-3.2.1.jar"
+filename = "remnant_mobs-neoforge-1.21.1-3.4.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4eSfhd3M/versions/6XQvRKGO/remnant_mobs-neoforge-1.21.1-3.2.1.jar"
-hash-format = "sha512"
-hash = "14a6ee0e5fcc4bd282f2398c99133b9b9cc0d1ba6298764cae604cdb582492ac8771732199eeba4357f6b87992dba06bbbb860f47b7d6ef2113f52acc6ffd7a9"
+hash-format = "sha1"
+hash = "7586974b7ac44082744045f2c220802e4d57451e"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9685460
+file-id = 10532600
 project-id = 1088344
-[update.modrinth]
-mod-id = "4eSfhd3M"
-version = "6XQvRKGO"

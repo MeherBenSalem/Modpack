@@ -1,16 +1,13 @@
 name = "Remnants | Skills and Powers (mod id elementals, formerly Elementals)"
-filename = "remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar"
+filename = "remnants-skills-and-powers-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/RFO8VXZx/versions/Ronett7j/remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar"
-hash-format = "sha512"
-hash = "d4b97092fb7f964b10ec65a54107b57f604ba1c3e996e9a40c0346f112a72a8ceda7fd8fdcc6c417020cc17d42324b0beaa6aff5aa9ba0f084b07076effdbbb6"
+hash-format = "sha1"
+hash = "d74ee02353e9f33e7c03a8808284bc6a8e98d2cb"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9418493
+file-id = 10531259
 project-id = 1228643
-[update.modrinth]
-mod-id = "RFO8VXZx"
-version = "Ronett7j"

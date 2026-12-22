@@ -1,16 +1,13 @@
 name = "Core RPG - Quests Engine"
-filename = "corerpg-quests-1.21.1-neoforge-1.0.1.jar"
+filename = "corerpg_quests-neoforge-1.21.1-1.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ywtf09FK/versions/QTsqD5Bd/corerpg-quests-1.21.1-neoforge-1.0.1.jar"
-hash-format = "sha512"
-hash = "bb77cd70ff25aed33dab30c4dbc96b7745ba1d85952e4b6df74909e571fd164a02d803a37dba55ae3bf4bc265fac6eea296cfc0154dbf88dade4d5f7d95b49f4"
+hash-format = "sha1"
+hash = "e591192fbf3ea5980efb4f9ca89eb0629b303767"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9554692
+file-id = 10211796
 project-id = 1585209
-[update.modrinth]
-mod-id = "ywtf09FK"
-version = "QTsqD5Bd"

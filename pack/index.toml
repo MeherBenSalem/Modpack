@@ -38,7 +38,7 @@ hash = "a0df30f518d4d3acc3be7a1a92c749ba7f025b5f9bf7acf1645fb5bbd68302c2"
 
 [[files]]
 file = "config/corerpg_quests/book/chapters/n_chrono.json"
-hash = "7d1408dfaa3c3374713a8e1175d50a146d686ed323b633b3d9bb55671eb5b1dc"
+hash = "a7b612ff2175846f9179a3c17b046a86219251b767d5b880ab43b2e31359a998"
 
 [[files]]
 file = "config/corerpg_quests/book/chapters/n_coast.json"
@@ -418,7 +418,7 @@ hash = "e24e9233a30959031fca90cead5f6d747a62956d514a9e68b9f0b2f4a8557944"
 
 [[files]]
 file = "config/ras/items_lock.json"
-hash = "22e0109b50b31830bc725484ffc74868001b31b3d129c8c56d35c37996d7a702"
+hash = "52161327e51f95abf61504883afbb98942663e4f12dc7d9a4a2d72db1e24bbd6"
 
 [[files]]
 file = "config/ras/levelup_rewards.json"
@@ -430,7 +430,7 @@ hash = "a683f111ab78bd733fff7c1c9b04bdc0c8c925ce5f62f29b4615db7446894c7e"
 
 [[files]]
 file = "config/ras/settings.json"
-hash = "d2e71ffee3206b5522c6916b7471ce1cbb014828bd93dc49225fa80c5345a263"
+hash = "1e8779886d09f9844596ded0342c97dd15b12c6a5ea4a08ba4b8f11534fe78e9"
 
 [[files]]
 file = "config/remnant_mobs/difficulty.json"
@@ -1548,7 +1548,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-farming-plus.pw.toml"
-hash = "e2abe7f7bf05658eb1dd99cd0a01f66e2bb365c9412cc065147a586037bc76a6"
+hash = "4b4dd79dc168799c1a74ccf067ac40c7f1cd9fd338785d446a4b5844e2a1edcd"
 metafile = true
 
 [[files]]
@@ -1588,7 +1588,7 @@ metafile = true
 
 [[files]]
 file = "mods/chronofall.pw.toml"
-hash = "fd9b1214a5650ac7b90231f99421e2e2d274014020e7e9518298dedb224120c8"
+hash = "cc791a8a4ab50fe12c30bf3a7f57ef66d591142810ec61af85dc383e10cc81e5"
 metafile = true
 
 [[files]]
@@ -1633,12 +1633,12 @@ metafile = true
 
 [[files]]
 file = "mods/core-utilities.pw.toml"
-hash = "d6e0d54b539f2fff53857497ca2716455df5c040b0d3cb5c33fadf8ae363f475"
+hash = "1430cc40d117971e95053fee3494415c1324c9137d7b02ad7f8beb560af4f185"
 metafile = true
 
 [[files]]
 file = "mods/corerpg-quests.pw.toml"
-hash = "aee92bb6a0834add9cf9690a462241f1b189e699b6bd7bf46dc9b2e998fb739b"
+hash = "0ff5c7ed5a0725d69dd057e9000dc6dfedd78948e1a023d6fff8a08331a53570"
 metafile = true
 
 [[files]]
@@ -1758,7 +1758,7 @@ metafile = true
 
 [[files]]
 file = "mods/fisherman-coast.pw.toml"
-hash = "9633bd772167faa2a4ec42860e3921ffd5f008936312aac5bde02e263e5431e6"
+hash = "1458e3b9695b6f57f4099e8c92e3f375d4d62a5bca72f7fa73a08259556862e1"
 metafile = true
 
 [[files]]
@@ -1838,7 +1838,7 @@ metafile = true
 
 [[files]]
 file = "mods/jauml.pw.toml"
-hash = "c045aebfa42b9d411e4b88506221be1f8c549aea04487b86d8802652b13d9a33"
+hash = "8cb71b250434e2abbc7b36880df47b6e63acbc908c03d81bf26cf466fbcf643f"
 metafile = true
 
 [[files]]
@@ -1928,7 +1928,7 @@ metafile = true
 
 [[files]]
 file = "mods/mob-loot-bags.pw.toml"
-hash = "4f2b26c1b16a61d727ea21c55a7bad1479415c9544222f30013f60ac09ddb435"
+hash = "980a8ba9009af29e50e8040c9b68b140980cdd245b2010ab0ade7fef664e4731"
 metafile = true
 
 [[files]]
@@ -1963,7 +1963,7 @@ metafile = true
 
 [[files]]
 file = "mods/much-more-dungeons.pw.toml"
-hash = "291cce12883358c1849937fc5ea83d186b2e8e727b64fabea4913ca84d915ba7"
+hash = "7e6d83758f70cde768ecc7028c78eadb4c16de0272653970f5dbaf998031f591"
 metafile = true
 
 [[files]]
@@ -2003,7 +2003,7 @@ metafile = true
 
 [[files]]
 file = "mods/omnivault.pw.toml"
-hash = "58fee02af16335a2cb28ebe498920fb3643aae994fe65ff3ab2f2b04332eec42"
+hash = "fd66285b58fe0fe1e083eac140be6d40b8377f3e34b98219c83329e38651e223"
 metafile = true
 
 [[files]]
@@ -2063,42 +2063,42 @@ metafile = true
 
 [[files]]
 file = "mods/reconstructed-wands.pw.toml"
-hash = "ce7d93360705027416071adaa8d75f6eb34e064f2e7850aff51b7f3debe2266a"
+hash = "cbf393202e9633b46850ca161ab1d5c94fc71164d5170137426a66a3dbcd9506"
 metafile = true
 
 [[files]]
 file = "mods/remnants-eclipsed-realm.pw.toml"
-hash = "1f9d71b9708076fc49a161002cd25eb66be0a97f40daba29633ea1557c605fb3"
+hash = "d1bd8837d83c9a39daed2f88567dbdcaa1994a6297e9d07fc717c6e2273cd17f"
 metafile = true
 
 [[files]]
 file = "mods/remnants-fellowship.pw.toml"
-hash = "9d7b6dcd6831a358074f7655acb128838dbec9e8231fba9bfe94079d53fc3121"
+hash = "fa1e8c43fbe0770b532b91334f3097dc755f477c36c64c3d4cb6e95d696dca03"
 metafile = true
 
 [[files]]
 file = "mods/remnants-minimap.pw.toml"
-hash = "1774a0889cbd1b8e511c7a605ac08687296e5cd0ae1a1a0980796be2d0b3e52d"
+hash = "cef1b0a28c561b143ae98b894193f59d7342fd0bb57f69c897efad7129d34da8"
 metafile = true
 
 [[files]]
 file = "mods/remnants-roguelite-dungeons.pw.toml"
-hash = "808ffcd5844c349459822a1ed1767109e1808328d183f4903bffa5a95c7c0671"
+hash = "39105f82073754434754e8ecfe745b2b7b96f79b236e877bd8daba800a38a110"
 metafile = true
 
 [[files]]
 file = "mods/remnants-rpg-mobs.pw.toml"
-hash = "2727e3204dba12b48c1fc27f8e979b4783816cbc37b8cbb31ee8b17d4cc791d2"
+hash = "850096a45644690dabcf3a284db7f24d62ed364929dc3d18b4177ad86e384074"
 metafile = true
 
 [[files]]
 file = "mods/remnants-rpg-stats-skills-progression.pw.toml"
-hash = "96e8be5cb5a53a42686c1a03ea602a6266c1fc29436a1d7598445b0aab302870"
+hash = "cae4dbaf712fabdfe51fcea87809c75062c771611a49015d2c0f19092dbf5d86"
 metafile = true
 
 [[files]]
 file = "mods/remnants-skills-and-powers.pw.toml"
-hash = "1cc5c506266998bf435c09432677a955720965bdd7f34a2fdeb62d865b4643d8"
+hash = "5afe936f3284404edd9620e2633bbbdddce88365c0c11757329f0409acbb30fc"
 metafile = true
 
 [[files]]
@@ -2118,7 +2118,7 @@ metafile = true
 
 [[files]]
 file = "mods/runeborn-soulslike-rpg-progression.pw.toml"
-hash = "acf62ad90ca4c6ce08c32e28f8b6c7823d1e79fa103a06108344fa74a9ef134f"
+hash = "7a5425a77980a1a732c2cf603e3cfdbaabf612b824a71e183e2e9ee2da36c21b"
 metafile = true
 
 [[files]]
@@ -2133,7 +2133,7 @@ metafile = true
 
 [[files]]
 file = "mods/smart-villagers-ai.pw.toml"
-hash = "d4340db6bb2ae03dd60c386c46c7e20a35a6ee6e68396bd5ee65f3f5922733a8"
+hash = "ca04be016d3192860d53feeaaa625a1a72f8a16a49487b12876e03ca941ad1d1"
 metafile = true
 
 [[files]]
@@ -2173,12 +2173,12 @@ metafile = true
 
 [[files]]
 file = "mods/spore-and-stem.pw.toml"
-hash = "3e3034211ea3bf3212ce90cc47ed43607edd4b13bf0556569379ac16539409d0"
+hash = "dfeec35bd891d0757a4da66926fb7da819e6f2b69403e50ebc91eb9fbc3a9d0e"
 metafile = true
 
 [[files]]
 file = "mods/sprout-and-soil.pw.toml"
-hash = "dbc1223157bcce0a91f015c5360d5e215e0a4b5dba0dae3e4f45db8f7c6e30c7"
+hash = "b3ef4ebf50f6a37b329380aada62fd2743950652fffa698ba5978f99ec6944f3"
 metafile = true
 
 [[files]]
@@ -2213,7 +2213,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-gingerbread-house.pw.toml"
-hash = "4d9bdd678172f1ef200245121e528ce0c428b88ca74b7f8c8dd3d805f4021c57"
+hash = "98216379fa9daad53ef682e784bb7c5aae2ac85eba5a589b2c0025dd96691704"
 metafile = true
 
 [[files]]
@@ -2223,7 +2223,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-witch-hut.pw.toml"
-hash = "2d879ba1e7ba34dc2ea96de51136ddcc4a144004af339c8c218857ac0f9e1009"
+hash = "1b9386691b1c1cf92382ba1dba9f5084fd1ae3abc2a47bdeb0de3f08eb48736c"
 metafile = true
 
 [[files]]

@@ -1,16 +1,13 @@
 name = "The Gingerbread House (mod id christmas_ginger_house)"
-filename = "christmas_ginger_house-neoforge-1.21.1-2.0.0.jar"
+filename = "christmas_ginger_house-neoforge-1.21.1-2.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ddgd2w2n/versions/F1my73Sp/christmas_ginger_house-neoforge-1.21.1-2.0.0.jar"
-hash-format = "sha512"
-hash = "e79a0c36b067d26227207c2c4ba3af76baed1a5e6d94f35de4e8cf9109d8bc4c331cea3dbde2eeed1def39db5cedb47283c69618cb25d280b4ed5975e1ff3c33"
+hash-format = "sha1"
+hash = "5b7a340e1c40f6cefaf1048d0d12ffd6871e3ba2"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9452375
+file-id = 9788316
 project-id = 1409805
-[update.modrinth]
-mod-id = "Ddgd2w2n"
-version = "F1my73Sp"

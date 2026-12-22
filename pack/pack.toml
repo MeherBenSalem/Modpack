@@ -1,13 +1,13 @@
 name = "Remnants | The Modpack Season 1"
 author = "NightBeam Studio"
-version = "1.0.0-beta.15"
+version = "1.0.0-beta.16"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "681cf32763967f0a4dfc83db9267a153011f522c3cfc4fa28b5305c980fd1c5c"
+hash = "6590495607c5e098fbae4c39840a1045207299826627b1a22618e43fdb2cb5aa"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"

@@ -1,16 +1,13 @@
 name = "Remnants | The Eclipsed Realm (mod id remnant_bosses, \"Remnant Bosses\")"
-filename = "remnant_bosses-neoforge-1.21.1-3.1.2.jar"
+filename = "remnant_bosses-neoforge-1.21.1-3.1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/coZxDAGe/versions/Gqked0ok/remnant_bosses-neoforge-1.21.1-3.1.2.jar"
-hash-format = "sha512"
-hash = "7db726b78196fed5b102caa261ac14daba6c77b1559f7768fede60e3eadfcae7579e842c87f285ee75a3a27a4eac17f42a99a20b9cbca21aafa91cdd9e470ec9"
+hash-format = "sha1"
+hash = "c195077fd814292f6b1671832b0e5a090c2e838c"
+mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9664534
+file-id = 10211998
 project-id = 1225026
-[update.modrinth]
-mod-id = "coZxDAGe"
-version = "Gqked0ok"

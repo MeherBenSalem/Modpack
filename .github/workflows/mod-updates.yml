@@ -1,0 +1,24 @@
+# List which mods have a newer public (approved) file than the pack uses. Changes nothing: run it before
+# "Pack update and boot test" to see whether a fresh upload has passed CurseForge's review.
+name: List mod updates
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: Only check these mods (comma-separated slugs from src/mods.json)
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ONLY: ${{ inputs.only }}
+        run: python3 tools/update_mods.py ${ONLY:+--only "$ONLY"}

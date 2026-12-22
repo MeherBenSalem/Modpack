@@ -26,8 +26,12 @@
 ### New
 
 - **Your RPG level shows** under your name and in the Tab list in multiplayer.
+- **Health as numbers** on the RPG Stats display, with absorption in gold after it.
+- **Sellsword equipment.** Open the roster (**U**), pick a sellsword and click **Equipment** to hand over armour and weapons. Sellswords also walk, stand and fight with new animations.
 - **Sellsword slot keys** summon or stow one ally each, and the party frames can be hidden or moved to another corner. Pick the keys in Controls, under Remnants | Fellowship.
+- **The map remembers the world, not the address,** so guests keep their map and markers when a friend's address changes. Markers can be shared in chat.
 - **Minimap up to 512 pixels,** an icon size for each marker group, and a switch for the world map's coordinates.
+- **OmniVault:** pick between recipes that share ingredients, add filter slots to a Storage Bus with the Filter Upgrade, and wear a backpack in a Curios slot.
 - **Shift-clicking a Crafting Terminal's result** makes one stack instead of using up the whole vault. `shiftClickCraftsOneStack` in `config/omnivault-common.toml` brings the old way back.
 
 ### Updated
@@ -39,12 +43,12 @@ NeoForge goes from 21.1.265 to **21.1.268**. The CurseForge app and the server p
 | Core RPG - Quests Engine | 1.0.1 | 1.1.0 |
 | Core Utilities | 2.0.3 | 2.0.4 |
 | Much More Dungeons | 2.0.1 | 2.0.2 |
-| OmniVault | 2.0.4 | 2.1.0 |
-| Remnants: Advanced Minimap & Waypoints | 2.1.0 | 2.3.0 |
-| Remnants: Fellowship | 2.0.2 | 2.1.0 |
+| OmniVault | 2.0.4 | 2.2.0 |
+| Remnants: Advanced Minimap & Waypoints | 2.1.0 | 2.4.0 |
+| Remnants: Fellowship | 2.0.2 | 2.2.0 |
 | Remnants: Roguelite Dungeons | 1.0.2 | 1.1.0 |
 | Remnants: RPG Mobs | 3.2.1 | 3.4.0 |
-| Remnants: RPG Stats, Skills & Progression | 5.1.3 | 5.2.0 |
+| Remnants: RPG Stats, Skills & Progression | 5.1.3 | 5.3.0 |
 | Remnants: Skills and Powers | 2.0.2 | 2.1.0 |
 | Remnants: The Eclipsed Realm | 3.1.2 | 3.1.6 |
 | Runeborn | 3.0.2 | 3.3.0 |

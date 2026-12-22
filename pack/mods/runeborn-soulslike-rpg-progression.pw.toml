@@ -1,13 +1,13 @@
 name = "Runeborn | Soulslike RPG progression"
-filename = "runeborn-neoforge-1.21.1-3.3.0.jar"
+filename = "runeborn-neoforge-1.21.1-3.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "05a0d1bbdf1eb783128cd81484bacc92d81d2c7b"
+hash = "70aacea128a083eaf887ed6ab31ad7fc8cbee669"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10351397
+file-id = 10533781
 project-id = 1150827

@@ -1928,7 +1928,7 @@ metafile = true
 
 [[files]]
 file = "mods/mob-loot-bags.pw.toml"
-hash = "980a8ba9009af29e50e8040c9b68b140980cdd245b2010ab0ade7fef664e4731"
+hash = "b8240859391158424f94c07ffd01e17d60628746df4678b3034fd86ef95ce357"
 metafile = true
 
 [[files]]
@@ -2068,7 +2068,7 @@ metafile = true
 
 [[files]]
 file = "mods/remnants-eclipsed-realm.pw.toml"
-hash = "d1bd8837d83c9a39daed2f88567dbdcaa1994a6297e9d07fc717c6e2273cd17f"
+hash = "aa0ff745aa1ca4e8317d181dd4cd7f7df1774b7a1132a2a0812d842794ac600b"
 metafile = true
 
 [[files]]
@@ -2118,7 +2118,7 @@ metafile = true
 
 [[files]]
 file = "mods/runeborn-soulslike-rpg-progression.pw.toml"
-hash = "7a5425a77980a1a732c2cf603e3cfdbaabf612b824a71e183e2e9ee2da36c21b"
+hash = "9977227fedabfba228a72de039b383cb5fe337d7725fac18e9fc50ba6a3e4202"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Mob LootBags"
-filename = "mob_loot_bags-neoforge-1.21.1-2.0.3.jar"
+filename = "mob_loot_bags-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9178a38548143d4e331f861085bfc11b25b88e77"
+hash = "e126253eb34abfa8dd8cfde0238831eefabf3d95"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9680878
+file-id = 10533856
 project-id = 1093276

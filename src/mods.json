@@ -2642,8 +2642,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1093276,
-   "file_id": 9680878,
-   "filename": "mob_loot_bags-neoforge-1.21.1-2.0.3.jar"
+   "file_id": 10533856,
+   "filename": "mob_loot_bags-neoforge-1.21.1-2.1.0.jar"
   },
   "required_deps": [],
   "optional_deps": [],
@@ -2693,8 +2693,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1225026,
-   "file_id": 10211998,
-   "filename": "remnant_bosses-neoforge-1.21.1-3.1.6.jar"
+   "file_id": 10533437,
+   "filename": "remnant_bosses-neoforge-1.21.1-3.2.0.jar"
   },
   "required_deps": [
    "geckolib",
@@ -2826,8 +2826,8 @@
   "license": "Apache-2.0",
   "curseforge": {
    "project_id": 1150827,
-   "file_id": 10351397,
-   "filename": "runeborn-neoforge-1.21.1-3.3.0.jar"
+   "file_id": 10533781,
+   "filename": "runeborn-neoforge-1.21.1-3.4.0.jar"
   },
   "required_deps": [],
   "optional_deps": [

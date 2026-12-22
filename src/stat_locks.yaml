@@ -15,6 +15,11 @@
 attributes: {vitality: 1, attack_power: 2, attack_speed: 3, protection: 4, agility: 5, fortitude: 6, toughness: 7,
              exploration: 8}
 
+# RPG Stats checks a [level] lock against the stat's value, not the points spent. For these three the value is a small
+# decimal (Agility 0.1 + 0.0025 a point, Attack Speed about 4, Fortitude about 0.1), so a lock of 10 or more could never
+# be met. They are written as [points] locks instead (RPG Stats 5.1.4+): the number is the points a player has spent.
+points_locks: [attack_speed, agility, fortitude]
+
 items:
   attack_power:          # weapons and tools
     12: [minecraft:diamond_sword, minecraft:diamond_pickaxe, minecraft:diamond_axe, minecraft:diamond_shovel,
@@ -90,11 +95,9 @@ items:
          remnant_bosses:warden_boots]
     40: [remnant_bosses:regalia_cuirass, remnant_bosses:regalia_greaves, remnant_bosses:regalia_sabatons]
   agility:               # anything that flies
-    # RPG Stats checks a lock against the stat's value, not the points spent. Agility's value is movement speed,
-    # 0.1 + 0.0025 a point, so these are written in that unit (the integer levels used to need thousands of points).
-    0.12: [minecraft:elytra]            # 8 points
-    0.13: [deeperdarker:soul_elytra]    # 12 points
-    0.135: [chronofall:jetpack]         # 14 points; its Fabricator recipe needs blaze rods: an Act IV item
+    8: [minecraft:elytra]
+    12: [deeperdarker:soul_elytra]
+    14: [chronofall:jetpack]            # its Fabricator recipe needs blaze rods: an Act IV item
   fortitude:             # gauntlets and the heaviest hammers: you have to be able to stand your ground
     14: [mowziesmobs:earthrend_gauntlet]
     16: [block_factorys_bosses:ice_gauntlet, block_factorys_bosses:sandworm_gauntlet]

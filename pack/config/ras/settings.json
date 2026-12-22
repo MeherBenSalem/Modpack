@@ -337,5 +337,10 @@
   "global_stats_ui_color": "§4",
   "strict_config_mode": true,
   "validation_mode": "warn",
-  "debug_performance": false
+  "debug_performance": false,
+  "level_requirements_enabled": true,
+  "show_level_on_nameplate": true,
+  "vanilla_xp_conversion": false,
+  "vanilla_xp_conversion_rate": 1.0,
+  "vanilla_xp_conversion_from_mob_kills": false
 }

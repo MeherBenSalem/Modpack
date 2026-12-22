@@ -1,7 +1,8 @@
-# Update and test a pack branch: move every mod to its newest 1.21.1 NeoForge file (only when CurseForge and
-# Modrinth both have it), rebuild pack/ and dist/, check the CurseForge ids, boot the server pack until "Done",
-# then boot a client into that world. Changes to src/ and pack/ are committed back to the branch.
-# Runs on pushes to pack/** branches, or by hand.
+# Update and test the pack: move mods to their newest 1.21.1 NeoForge file (all of them, or the ones in `only`),
+# rebuild pack/ and dist/, check the CurseForge ids, boot the server pack until "Done", then boot a client into that
+# world with the CurseForge files players get. Changes to src/, pack/ and research/registry/live/ are committed back to
+# the branch. With `upgrade_from`, a second job makes a world with that older version of the pack and loads it with
+# the new one. Runs on pushes to pack/** branches, or by hand on any branch (main included).
 name: Pack update and boot test
 
 on:
@@ -13,6 +14,18 @@ on:
         description: Move mods to their newest files first (true/false)
         required: false
         default: "true"
+      only:
+        description: Only move these mods (comma-separated slugs from src/mods.json); updates for the rest are just listed
+        required: false
+        default: ""
+      dump_live:
+        description: Also record the game's real ids and recipes for tools/validate_pack.py, and run it (true/false)
+        required: false
+        default: "false"
+      upgrade_from:
+        description: Also load a world made with the pack at this commit or tag
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -33,9 +46,12 @@ jobs:
       - run: pip install pyyaml
       - name: Update mods
         if: ${{ github.event_name == 'push' || inputs.update == 'true' }}
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
           mkdir -p reports
-          python3 tools/update_mods.py --write 2>&1 | tee reports/update-mods.txt
+          python3 tools/update_mods.py --write ${ONLY:+--only "$ONLY"} 2>&1 | tee reports/update-mods.txt
+          if [ -n "$ONLY" ]; then python3 tools/update_mods.py 2>&1 | tee reports/other-updates.txt; fi
       - name: Build the pack, the CurseForge zip, the .mrpack and the server pack
         run: |
           mkdir -p reports
@@ -44,13 +60,19 @@ jobs:
         continue-on-error: true
         id: checkcf
         run: python3 tools/check_cf.py 2>&1 | tee reports/check-cf.txt; exit ${PIPESTATUS[0]}
+      - name: Record what the game registers, and validate the quests against it
+        if: ${{ inputs.dump_live == 'true' }}
+        run: |
+          python3 tools/dump_live.py 2>&1 | tee reports/dump-live.txt
+          python3 tools/validate_pack.py 2>&1 | tee reports/validate-pack.txt
       - name: Commit updated mods back to the branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add src pack
+          git add src pack research/registry/live
           if ! git diff --cached --quiet; then
             git commit -m "Pack: move mods to their newest 1.21.1 NeoForge files (automated)"
+            git pull --rebase
             git push
           fi
       - name: Boot the server pack
@@ -62,14 +84,14 @@ jobs:
       - name: Boot a client into that world
         id: client
         continue-on-error: true
-        run: python3 tools/test_client.py --seconds 120 --xmx 8G 2>&1 | tee reports/test-client.txt; exit ${PIPESTATUS[0]}
+        run: python3 tools/test_client.py --curseforge --seconds 120 --xmx 8G 2>&1 | tee reports/test-client.txt; exit ${PIPESTATUS[0]}
       - name: Collect reports
         if: always()
         run: |
           mkdir -p reports/server reports/client
           cp run/serverpack/boot-report.json run/serverpack/logs/latest.log reports/server/ 2>/dev/null || true
           cp -r run/serverpack/crash-reports reports/server/ 2>/dev/null || true
-          cp run/client/boot-report.json run/client/boot.png run/client/logs/latest.log reports/client/ 2>/dev/null || true
+          cp run/client/boot-report.json run/client/boot.png run/client/boot-end.png run/client/logs/latest.log reports/client/ 2>/dev/null || true
           cp -r run/client/crash-reports reports/client/ 2>/dev/null || true
           ls -la dist > reports/dist.txt 2>/dev/null || true
       - uses: actions/upload-artifact@v4
@@ -82,3 +104,57 @@ jobs:
         run: |
           echo "check_cf: ${{ steps.checkcf.outcome }}, server: ${{ steps.server.outcome }}, client: ${{ steps.client.outcome }}"
           exit 1
+
+  upgrade-test:
+    if: ${{ inputs.upgrade_from != '' }}
+    needs: update-and-test
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}      # the branch as update-and-test left it
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: pip install pyyaml
+      - name: Make a world with the older pack
+        env:
+          FROM: ${{ inputs.upgrade_from }}
+        run: |
+          mkdir -p reports
+          git worktree add ../old "$FROM"
+          (cd ../old && python3 tools/build_pack.py --export && python3 tools/test_server.py --timeout 1500) 2>&1 | tee reports/old-server.txt
+      - name: Load that world with this pack
+        id: server
+        continue-on-error: true
+        run: |
+          python3 tools/build_pack.py --export
+          mkdir -p run/serverpack && mv ../old/run/serverpack/world run/serverpack/world
+          python3 tools/test_server.py --keep-world --timeout 1500 2>&1 | tee reports/test-server.txt; exit ${PIPESTATUS[0]}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 x11-utils imagemagick > /dev/null
+      - name: Join that world with a client
+        id: client
+        continue-on-error: true
+        run: python3 tools/test_client.py --curseforge --seconds 90 --xmx 8G 2>&1 | tee reports/test-client.txt; exit ${PIPESTATUS[0]}
+      - name: Collect reports
+        if: always()
+        run: |
+          mkdir -p reports/server reports/client
+          cp run/serverpack/logs/latest.log reports/server/ 2>/dev/null || true
+          cp -r run/serverpack/crash-reports reports/server/ 2>/dev/null || true
+          cp run/client/boot.png run/client/boot-end.png run/client/logs/latest.log reports/client/ 2>/dev/null || true
+          cp -r run/client/crash-reports reports/client/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: upgrade-reports
+          path: reports
+      - name: Fail when a boot failed
+        if: steps.server.outcome != 'success' || steps.client.outcome != 'success'
+        run: exit 1

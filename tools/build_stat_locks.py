@@ -32,7 +32,9 @@ def main():
     errors, seen = [], set()
     attrs = spec["attributes"]
     items = []
+    points = set(spec.get("points_locks") or [])
     for attr, levels in spec["items"].items():
+        need = "points" if attr in points else "level"
         for level, ids in sorted(levels.items()):
             for i in ids:
                 if i not in known:
@@ -40,7 +42,7 @@ def main():
                 if i in seen:
                     errors.append(f"{i} is locked twice")
                 seen.add(i)
-                items.append(f"[item]{i}[itemEnd][attribute]{attrs[attr]}[attributeEnd][level]{level}[levelEnd]")
+                items.append(f"[item]{i}[itemEnd][attribute]{attrs[attr]}[attributeEnd][{need}]{level}[{need}End]")
     blocks = []
     for level, ids in sorted(spec["blocks"].items()):
         for b in ids:
@@ -85,7 +87,7 @@ def main():
         "armor_weighting": {"enabled": False, "per_armor_point": 0, "max_multiplier": 5},
         "rules": mob_rules}, indent=2) + "\n")
     # The Valor each level costs. settings.json is RPG Stats' main file, so the pack ships all of it: the mod's own
-    # defaults (src/ras_settings.json, as RPG Stats 5.1.3 writes them) with the table replaced.
+    # defaults (src/ras_settings.json, as RPG Stats 5.3.0 writes them) with the table replaced.
     lv = spec["leveling"]
     settings = json.loads((ROOT / "src" / "ras_settings.json").read_text())
     early, base = lv["early_levels"], lv["early_levels"] * lv["early_step"]

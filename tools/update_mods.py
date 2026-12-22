@@ -13,7 +13,9 @@ Fresh answers every run; no cache.
 
 A mod only moves when BOTH platforms have the same new version (same file name, or the same version number in it),
 so the CurseForge zip, the server pack built from CurseForge files and the Modrinth pack never drift apart; a
-version that is public on one platform only is reported as "waiting" and the mod stays where it is.
+version that is public on one platform only is reported as "waiting" and the mod stays where it is. NightBeam's own
+mods are published on CurseForge only (since Nov 2026), so src/mods.json lists no Modrinth file for them and they move on
+CurseForge alone.
 """
 import argparse
 import json

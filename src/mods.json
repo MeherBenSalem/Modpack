@@ -2546,17 +2546,6 @@
   "category": "farming QoL",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "cYvmbMbJ",
-   "version_id": "Tnsm7vVi",
-   "version_number": "1.0.0+neoforge-1.21.1",
-   "filename": "better_farming_plus-neoforge-1.21.1-1.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/cYvmbMbJ/versions/Tnsm7vVi/better_farming_plus-neoforge-1.21.1-1.0.0.jar",
-   "sha1": "7d6df4fad37bd49b5184d5d7d45f537c5a08746e",
-   "sha512": "1ed907d0d81fd0955cf9b202fe2862e2831f5e87440bab3db376a71c11c6d9a0742f53cb7a33622e6c0d549e6bfae6b4478a6910c2f8d68b194ab7ee566cf560",
-   "size": 352705,
-   "date_published": "2026-10-25T10:04:09.980866Z"
-  },
   "curseforge": {
    "project_id": 1255531,
    "file_id": 9319765,
@@ -2576,17 +2565,6 @@
   "category": "farming and cooking",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "nZVwZSoj",
-   "version_id": "c3ZzjRaE",
-   "version_number": "1.0.0+neoforge-1.21.1",
-   "filename": "sprout_and_soil-neoforge-1.21.1-1.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/nZVwZSoj/versions/c3ZzjRaE/sprout_and_soil-neoforge-1.21.1-1.0.0.jar",
-   "sha1": "c6882f70f75ff8ebc24bdf09ec80fdfa4ada0102",
-   "sha512": "d8857e5561efa789d068c95799062d743765271e95f1525c172c91db76a5507369b0a215fe85d4444633acc0706cc6006c85870429bb0dc2e34f59220cf99919",
-   "size": 1152032,
-   "date_published": "2026-10-31T09:38:30.220526Z"
-  },
   "curseforge": {
    "project_id": 1386319,
    "file_id": 9382178,
@@ -2608,17 +2586,6 @@
   "category": "worldgen / coastal structures",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "Dku9hJfB",
-   "version_id": "Evb6ajjS",
-   "version_number": "2.0.0+neoforge-1.21.1",
-   "filename": "fisherman_house-neoforge-1.21.1-2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/Dku9hJfB/versions/Evb6ajjS/fisherman_house-neoforge-1.21.1-2.0.0.jar",
-   "sha1": "042937b528e54903e7bd5e1d1953f8bcb9d7bc6d",
-   "sha512": "4b0937bad43e2f4e3efa693caf44cceecb34da0f4c7cbc2d13678125f80b6bc34a2f703715ed2f0c499ae3d84971a32e3cd3ae61f0ebe0db565e51d74de442e7",
-   "size": 513335,
-   "date_published": "2026-10-26T07:23:09.501954Z"
-  },
   "curseforge": {
    "project_id": 1388089,
    "file_id": 9330850,
@@ -2638,16 +2605,6 @@
   "category": "mobs",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "56wxSt5P",
-   "version_id": "TWyouCfp",
-   "version_number": "2.0.1+neoforge-1.21.1",
-   "filename": "spore_and_stem-neoforge-1.21.1-2.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/56wxSt5P/versions/TWyouCfp/spore_and_stem-neoforge-1.21.1-2.0.1.jar",
-   "sha1": "cc231740fafc7add5d01e4501819916346563d7b",
-   "sha512": "0f220313f92ade2cf49db18809fef38ce1dffdddfb83354d8a3d96cb958e29733f8f6adebce34df94e403c56a07b4ece1e525ce536d53d34057932fc2bf85245",
-   "size": 2294474
-  },
   "curseforge": {
    "project_id": 1390363,
    "file_id": 9474560,
@@ -2666,17 +2623,6 @@
   "category": "library",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "ihvBalM2",
-   "version_id": "ckXjNUBa",
-   "version_number": "3.0.0+neoforge-1.21.1",
-   "filename": "jauml-neoforge-1.21.1-3.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/ihvBalM2/versions/ckXjNUBa/jauml-neoforge-1.21.1-3.0.0.jar",
-   "sha1": "386c13eda9a471f456d1ef0d6bf4bd46993d2659",
-   "sha512": "b56c166f00ffdf5fc1e1a639834e696e7295d429feffd0d180b66a2bf94df8e5bc84b8b2982bc4239fc76351aebad64ab8a12b2af88a5f485137eb10c1154da4",
-   "size": 96107,
-   "date_published": "2026-10-23T13:35:09.743204Z"
-  },
   "curseforge": {
    "project_id": 1281310,
    "file_id": 9298019,
@@ -2696,16 +2642,6 @@
   "category": "loot",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "uEntVAnd",
-   "version_id": "huPqlxjq",
-   "version_number": "2.0.3+neoforge-1.21.1",
-   "filename": "mob_loot_bags-neoforge-1.21.1-2.0.3.jar",
-   "url": "https://cdn.modrinth.com/data/uEntVAnd/versions/huPqlxjq/mob_loot_bags-neoforge-1.21.1-2.0.3.jar",
-   "sha1": "9178a38548143d4e331f861085bfc11b25b88e77",
-   "sha512": "c05b0fa2d6fa252316bab559261e98568890ebd7782060ffacec5765ac331fbb6b29960bfa92ba0fc4318a0321fbf4cb4eaa784a68c9ce81c8ec89dcb7c05255",
-   "size": 553857
-  },
   "curseforge": {
    "project_id": 1093276,
    "file_id": 9680878,
@@ -2723,16 +2659,6 @@
   "category": "worldgen / dungeons",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "ydBxwDBa",
-   "version_id": "UVY2JEM6",
-   "version_number": "2.0.1+neoforge-1.21.1",
-   "filename": "muchmoredungeons-neoforge-1.21.1-2.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/ydBxwDBa/versions/UVY2JEM6/muchmoredungeons-neoforge-1.21.1-2.0.1.jar",
-   "sha1": "f52c8d84be5a93dbb306526b07bae3c5146209be",
-   "sha512": "e264b1996412963d2eef68a74b427a598387dba31b56ab960b22d831eb6b1280af51183244efcd9f7ac2144a3ac26c4c228b4daddff94bfa934e9824eba0c5f2",
-   "size": 583220
-  },
   "curseforge": {
    "project_id": 1499714,
    "file_id": 9422136,
@@ -2750,16 +2676,6 @@
   "category": "building QoL",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "zj6ZBpmY",
-   "version_id": "zvyv789W",
-   "version_number": "2.0.1+neoforge-1.21.1",
-   "filename": "reconstructedwands-neoforge-1.21.1-2.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/zj6ZBpmY/versions/zvyv789W/reconstructedwands-neoforge-1.21.1-2.0.1.jar",
-   "sha1": "5b467a091fc80f65b1bbd6e734b39c320c33e484",
-   "sha512": "b2798980cbb66f61a9c76195963817c252fb85da3c94e0970b6611ebd5a528a8cecae7309af9a94db5b9d77f2d8f60d2dbe2ba050e53047636152ebdf4ccb7cb",
-   "size": 252252
-  },
   "curseforge": {
    "project_id": 1425382,
    "file_id": 9422009,
@@ -2777,16 +2693,6 @@
   "category": "dimension / bosses",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "coZxDAGe",
-   "version_id": "Gqked0ok",
-   "version_number": "3.1.2+neoforge-1.21.1",
-   "filename": "remnant_bosses-neoforge-1.21.1-3.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/coZxDAGe/versions/Gqked0ok/remnant_bosses-neoforge-1.21.1-3.1.2.jar",
-   "sha1": "3a8308d088b3b48ced83256643dfe90a2808a885",
-   "sha512": "7db726b78196fed5b102caa261ac14daba6c77b1559f7768fede60e3eadfcae7579e842c87f285ee75a3a27a4eac17f42a99a20b9cbca21aafa91cdd9e470ec9",
-   "size": 3989372
-  },
   "curseforge": {
    "project_id": 1225026,
    "file_id": 9664534,
@@ -2807,16 +2713,6 @@
   "category": "companions / warband",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "B3cmf35A",
-   "version_id": "ZpyhVvk3",
-   "version_number": "2.0.2+neoforge-1.21.1",
-   "filename": "better_with_gold-neoforge-1.21.1-2.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/B3cmf35A/versions/ZpyhVvk3/better_with_gold-neoforge-1.21.1-2.0.2.jar",
-   "sha1": "6c8d18c39e39c6e577879524ef1827fbb6f9cc91",
-   "sha512": "622e403fc25f62fc5cc271507a3361ec7f8d047bfd01815be795a6bf87fc0784fdb2d1b9f5413023dceca30a11b871b0fd7ed61cb6dd30fd8c051ad8c997d4b8",
-   "size": 686750
-  },
   "curseforge": {
    "project_id": 1305455,
    "file_id": 9664137,
@@ -2834,18 +2730,8 @@
   "name": "Remnants | Advanced Minimap & Waypoints (mod id remnantminimaps, formerly Odyssey Map)",
   "slug": "remnants-minimap",
   "category": "map (client)",
-  "side": "client",
+  "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "lLviL6Oq",
-   "version_id": "Uw4ENAfY",
-   "version_number": "2.1.0+neoforge-1.21.1",
-   "filename": "remnantminimaps-neoforge-1.21.1-2.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/lLviL6Oq/versions/Uw4ENAfY/remnantminimaps-neoforge-1.21.1-2.1.0.jar",
-   "sha1": "7ba13835dc597632ed906ee2f5f884553194f808",
-   "sha512": "a92c69d85e9aea2b03fc8a33783cde874e546cba0c79c40b233390e1556d90424fc9612b05d0954ae3c08b4daff6b01f27f6cadc363cda546f48d995290f56b6",
-   "size": 1017104
-  },
   "curseforge": {
    "project_id": 1564458,
    "file_id": 9570837,
@@ -2863,16 +2749,6 @@
   "category": "roguelite dungeon dimension / story prologue",
   "side": "both",
   "license": "LicenseRef-All-Rights-Reserved",
-  "modrinth": {
-   "project_id": "gKOBlOap",
-   "version_id": "83KQPLv6",
-   "version_number": "1.0.2+mc1.21.1+neoforge",
-   "filename": "tbos-neoforge-1.21.1-1.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/gKOBlOap/versions/83KQPLv6/tbos-neoforge-1.21.1-1.0.2.jar",
-   "sha1": "30023bd65067d5436a3a0ffa72023d0d8db8d8f4",
-   "sha512": "899875378c465aa3520a75da0e7dd788d1b18ef8466d086bf012c5fd835409cea57026ce48e7240f986e35938f2674f1709ca76a7cb7be0f7939e56ad5ae227b",
-   "size": 12615022
-  },
   "curseforge": {
    "project_id": 1621994,
    "file_id": 9686358,
@@ -2893,16 +2769,6 @@
   "category": "mobs / difficulty scaling",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "4eSfhd3M",
-   "version_id": "6XQvRKGO",
-   "version_number": "3.2.1",
-   "filename": "remnant_mobs-neoforge-1.21.1-3.2.1.jar",
-   "url": "https://cdn.modrinth.com/data/4eSfhd3M/versions/6XQvRKGO/remnant_mobs-neoforge-1.21.1-3.2.1.jar",
-   "sha1": "25a06b17a5acbb5342cb03e9ca449739e5025823",
-   "sha512": "14a6ee0e5fcc4bd282f2398c99133b9b9cc0d1ba6298764cae604cdb582492ac8771732199eeba4357f6b87992dba06bbbb860f47b7d6ef2113f52acc6ffd7a9",
-   "size": 570544
-  },
   "curseforge": {
    "project_id": 1088344,
    "file_id": 9685460,
@@ -2922,16 +2788,6 @@
   "category": "progression / player stats",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "d85UTOuq",
-   "version_id": "MNSQ3nNf",
-   "version_number": "5.1.3+neoforge-1.21.1",
-   "filename": "rpg_attribute_system-neoforge-1.21.1-5.1.3.jar",
-   "url": "https://cdn.modrinth.com/data/d85UTOuq/versions/MNSQ3nNf/rpg_attribute_system-neoforge-1.21.1-5.1.3.jar",
-   "sha1": "6ebe5e4c0e30ef08279027cdcef328b80de2d2d2",
-   "sha512": "0c2e52533bd69842c9d1cdb7a3df374c6d5f7d7ccc7bb1f9c39d5a3b77d5333b835a907c2e31419b8095fb4b85364623791d244901cf12283e7ad5c00b18c63c",
-   "size": 3699030
-  },
   "curseforge": {
    "project_id": 1079687,
    "file_id": 9539426,
@@ -2951,16 +2807,6 @@
   "category": "magic / skill tree",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "RFO8VXZx",
-   "version_id": "Ronett7j",
-   "version_number": "2.0.2+neoforge-1.21.1",
-   "filename": "remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/RFO8VXZx/versions/Ronett7j/remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar",
-   "sha1": "47222b14208fad072f525a67744cf5af78713acc",
-   "sha512": "d4b97092fb7f964b10ec65a54107b57f604ba1c3e996e9a40c0346f112a72a8ceda7fd8fdcc6c417020cc17d42324b0beaa6aff5aa9ba0f084b07076effdbbb6",
-   "size": 616220
-  },
   "curseforge": {
    "project_id": 1228643,
    "file_id": 9418493,
@@ -2980,16 +2826,6 @@
   "category": "combat / soulslike progression",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "ENwBoUVH",
-   "version_id": "N4xK0W9h",
-   "version_number": "3.0.2+neoforge-1.21.1",
-   "filename": "runeborn-neoforge-1.21.1-3.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/ENwBoUVH/versions/N4xK0W9h/runeborn-neoforge-1.21.1-3.0.2.jar",
-   "sha1": "add64b4793709fc4a792178cba0425ec947a77d8",
-   "sha512": "90c51ba36e7b26a83aed498e664718f50af416462e3058bdc9832f38a6ba9c9295523f95be5832b4c41163c8946a20531c87d9308ab60c894f8bc389dc6cad3a",
-   "size": 715899
-  },
   "curseforge": {
    "project_id": 1150827,
    "file_id": 9713153,
@@ -3009,16 +2845,6 @@
   "category": "storage",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "Ss3e4qjk",
-   "version_id": "EBLpLHRv",
-   "version_number": "2.0.4+neoforge-1.21.1",
-   "filename": "omnivault-1.21.1-neoforge-2.0.4.jar",
-   "url": "https://cdn.modrinth.com/data/Ss3e4qjk/versions/EBLpLHRv/omnivault-1.21.1-neoforge-2.0.4.jar",
-   "sha1": "6f446110b5787f28661756c61c3c3dd5051f050d",
-   "sha512": "94ea03874abe34f7d4de8de22033963d0925494502f658b621f28a64dec1db146bbcd7e57fa4c4fe36a35c14c3544539368ababd1553afc8cd5c566b55910ad4",
-   "size": 1351411
-  },
   "curseforge": {
    "project_id": 1528758,
    "file_id": 9539320,
@@ -3036,17 +2862,6 @@
   "category": "NPC / villagers",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "l9oZCCPS",
-   "version_id": "bGNaqTaL",
-   "version_number": "2.0.0+neoforge-1.21.1",
-   "filename": "smartvillagers-neoforge-1.21.1-2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/l9oZCCPS/versions/bGNaqTaL/smartvillagers-neoforge-1.21.1-2.0.0.jar",
-   "sha1": "f9a901f1f3e93d2ec68233d5637d3039bacbbcf7",
-   "sha512": "196e5da485353e84d1f316bac60be9aded75eef3483d9d16e40daf9db4e4611ef6a08ac2bfc502b60e3874e3531cd90506dd14325ccd0c1309e526902af0710d",
-   "size": 285498,
-   "date_published": "2026-10-25T09:33:16.156471Z"
-  },
   "curseforge": {
    "project_id": 1567718,
    "file_id": 9319343,
@@ -3068,16 +2883,6 @@
   "category": "worldgen / structure",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "Ddgd2w2n",
-   "version_id": "F1my73Sp",
-   "version_number": "2.0.0+neoforge-1.21.1",
-   "filename": "christmas_ginger_house-neoforge-1.21.1-2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/Ddgd2w2n/versions/F1my73Sp/christmas_ginger_house-neoforge-1.21.1-2.0.0.jar",
-   "sha1": "c47137a69263d9e5163e77c0bd3eedad2eda1c5d",
-   "sha512": "e79a0c36b067d26227207c2c4ba3af76baed1a5e6d94f35de4e8cf9109d8bc4c331cea3dbde2eeed1def39db5cedb47283c69618cb25d280b4ed5975e1ff3c33",
-   "size": 793130
-  },
   "curseforge": {
    "project_id": 1409805,
    "file_id": 9452375,
@@ -3097,16 +2902,6 @@
   "category": "worldgen / structure",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "xcgCWpcP",
-   "version_id": "qvWchC7T",
-   "version_number": "2.0.1+neoforge-1.21.1",
-   "filename": "better_witch_huts-neoforge-1.21.1-2.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/xcgCWpcP/versions/qvWchC7T/better_witch_huts-neoforge-1.21.1-2.0.1.jar",
-   "sha1": "9ced3b6499e95cf968961ff11b0777f4fd591604",
-   "sha512": "0db1c32d00c58b68c08ac7fe18a8a1116f46630633a86957e3e749464d71311049dc3c68b614c4fe8ea50192ba9682b37d00d8a5cd14e5ac49684bc8b3a39637",
-   "size": 598039
-  },
   "curseforge": {
    "project_id": 1393188,
    "file_id": 9664070,
@@ -3969,16 +3764,6 @@
   "category": "quests-story-scripting",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "ywtf09FK",
-   "version_id": "QTsqD5Bd",
-   "version_number": "1.0.1+neoforge-1.21.1",
-   "filename": "corerpg-quests-1.21.1-neoforge-1.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/ywtf09FK/versions/QTsqD5Bd/corerpg-quests-1.21.1-neoforge-1.0.1.jar",
-   "sha1": "7ab16dd14c26c35b4144b8fc69cb9cf1af3e2ce1",
-   "sha512": "bb77cd70ff25aed33dab30c4dbc96b7745ba1d85952e4b6df74909e571fd164a02d803a37dba55ae3bf4bc265fac6eea296cfc0154dbf88dade4d5f7d95b49f4",
-   "size": 878765
-  },
   "curseforge": {
    "project_id": 1585209,
    "file_id": 9554692,
@@ -4675,16 +4460,6 @@
   "category": "Technology",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "uy92hxqE",
-   "version_id": "k7JqOtXh",
-   "version_number": "2.0.3+1.21.1-neoforge",
-   "filename": "core_utilities-neoforge-1.21.1-2.0.3.jar",
-   "url": "https://cdn.modrinth.com/data/uy92hxqE/versions/k7JqOtXh/core_utilities-neoforge-1.21.1-2.0.3.jar",
-   "sha1": "1c58150d9c963a783615070fc0ec89b565899cea",
-   "sha512": "a3f8813d2a8590e11b43ec5c6f12fe86327c50e8a074e01aaedd280461fdc171345fcea18b6b1069fda74eb1c1f879c06031e36aabd3d169e7d41b0bacf4c3a0",
-   "size": 1056348
-  },
   "curseforge": {
    "project_id": 1379111,
    "file_id": 9474533,
@@ -4702,16 +4477,6 @@
   "category": "Technology",
   "side": "both",
   "license": "Apache-2.0",
-  "modrinth": {
-   "project_id": "kVfzGwSI",
-   "version_id": "PKf0f5lf",
-   "version_number": "2.1.0+neoforge-1.21.1",
-   "filename": "chronofall-neoforge-1.21.1-2.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/kVfzGwSI/versions/PKf0f5lf/chronofall-neoforge-1.21.1-2.1.0.jar",
-   "sha1": "f92c91175d7cee38e63cfe42b7ca4cb2ce062aff",
-   "sha512": "b9c1adbb0f09a2b96be9e288474344a0467b6ed9c22238fab048bb8b4569d40bc73e8e9235298a92597773276d9919fe73fc3d3d65c9b9ccde8bf099ce4e42dd",
-   "size": 1008311
-  },
   "curseforge": {
    "project_id": 1353400,
    "file_id": 9422677,

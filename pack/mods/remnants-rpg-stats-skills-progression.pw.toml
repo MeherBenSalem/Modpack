@@ -1,13 +1,13 @@
 name = "Remnants | RPG Stats, Skills & Progression (RPG Attribute System, \"RAS\")"
-filename = "rpg_attribute_system-neoforge-1.21.1-5.2.0.jar"
+filename = "rpg_attribute_system-neoforge-1.21.1-5.3.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "feeaa2007ae2fac6a8a50dbf0618dc2702d4d293"
+hash = "89824e53114c9dc4008ecfc341f761bffa02308f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10350814
+file-id = 10532835
 project-id = 1079687

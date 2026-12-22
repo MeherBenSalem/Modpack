@@ -1,13 +1,13 @@
 name = "Remnants | Fellowship (mod id better_with_gold, formerly Better With Gold)"
-filename = "better_with_gold-neoforge-1.21.1-2.1.0.jar"
+filename = "better_with_gold-neoforge-1.21.1-2.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "19edb021d730a23d6ab5e58c977f3583ace79057"
+hash = "2d9cc711992fb9aff09c73884d165eddec558b29"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10351407
+file-id = 10533243
 project-id = 1305455

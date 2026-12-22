@@ -5011,6 +5011,7 @@
 "omnivault:drawer_trim":{"t":"minecraft:crafting_shaped","o":["omnivault:drawer_trim"],"i":[["minecraft:iron_nugget"],["#minecraft:planks"],["#minecraft:planks"],["#minecraft:planks"],["#minecraft:planks"],["minecraft:stick"],["minecraft:stick"],["minecraft:stick"],["minecraft:stick"]]},
 "omnivault:export_bus":{"t":"minecraft:crafting_shaped","o":["omnivault:export_bus"],"i":[["omnivault:logic_processor"],["omnivault:omnium_ingot"],["omnivault:omnium_ingot"],["minecraft:piston"]]},
 "omnivault:feeding_upgrade":{"t":"minecraft:crafting_shaped","o":["omnivault:feeding_upgrade"],"i":[["minecraft:apple"],["minecraft:bread"],["omnivault:logic_processor"],["minecraft:golden_carrot"],["omnivault:upgrade_base"]]},
+"omnivault:filter_upgrade":{"t":"minecraft:crafting_shapeless","o":["omnivault:filter_upgrade"],"i":[["omnivault:upgrade_base"],["minecraft:item_frame"],["minecraft:paper"]]},
 "omnivault:fluid_cell_16k":{"t":"minecraft:crafting_shapeless","o":["omnivault:fluid_cell_16k"],"i":[["omnivault:fluid_cell_housing"],["omnivault:storage_matrix_16k"]]},
 "omnivault:fluid_cell_16m":{"t":"minecraft:crafting_shapeless","o":["omnivault:fluid_cell_16m"],"i":[["omnivault:fluid_cell_housing"],["omnivault:storage_matrix_16m"]]},
 "omnivault:fluid_cell_1m":{"t":"minecraft:crafting_shapeless","o":["omnivault:fluid_cell_1m"],"i":[["omnivault:fluid_cell_housing"],["omnivault:storage_matrix_1m"]]},

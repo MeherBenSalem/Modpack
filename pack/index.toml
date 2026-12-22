@@ -2003,7 +2003,7 @@ metafile = true
 
 [[files]]
 file = "mods/omnivault.pw.toml"
-hash = "fd66285b58fe0fe1e083eac140be6d40b8377f3e34b98219c83329e38651e223"
+hash = "37fc2518e80d324a91315c1aa1996c02243a48316f40b761d07b5fd2e832d13e"
 metafile = true
 
 [[files]]
@@ -2073,12 +2073,12 @@ metafile = true
 
 [[files]]
 file = "mods/remnants-fellowship.pw.toml"
-hash = "fa1e8c43fbe0770b532b91334f3097dc755f477c36c64c3d4cb6e95d696dca03"
+hash = "84813cbb4e7d2aafd9618e46be1d459e4e60e0c8beddf142c31426a46c7bf3b4"
 metafile = true
 
 [[files]]
 file = "mods/remnants-minimap.pw.toml"
-hash = "cef1b0a28c561b143ae98b894193f59d7342fd0bb57f69c897efad7129d34da8"
+hash = "46d2076efa0b48508dcb48832debf7a57c7152ae704be09a4a88c1431d29bc1f"
 metafile = true
 
 [[files]]
@@ -2093,7 +2093,7 @@ metafile = true
 
 [[files]]
 file = "mods/remnants-rpg-stats-skills-progression.pw.toml"
-hash = "cae4dbaf712fabdfe51fcea87809c75062c771611a49015d2c0f19092dbf5d86"
+hash = "cbd787a1c195cdeeefc6f4a5a8a63238c2bb250b42adfbd50eb99c3f08707d1f"
 metafile = true
 
 [[files]]

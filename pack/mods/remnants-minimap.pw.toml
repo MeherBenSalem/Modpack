@@ -1,13 +1,13 @@
 name = "Remnants | Advanced Minimap & Waypoints (mod id remnantminimaps, formerly Odyssey Map)"
-filename = "remnantminimaps-neoforge-1.21.1-2.3.0.jar"
+filename = "remnantminimaps-neoforge-1.21.1-2.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "01841f0d57ae0aebbb40753dbf68282cacb519af"
+hash = "e1fb6e33602dec4bb9cfeb692e37f37e28874076"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10351416
+file-id = 10533210
 project-id = 1564458

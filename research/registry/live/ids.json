@@ -10606,6 +10606,7 @@
 "omnivault:everlasting_upgrade",
 "omnivault:export_bus",
 "omnivault:feeding_upgrade",
+"omnivault:filter_upgrade",
 "omnivault:fluid_cell_16k",
 "omnivault:fluid_cell_16m",
 "omnivault:fluid_cell_1m",
